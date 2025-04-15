@@ -2,6 +2,7 @@
 
 ## 🧱 전체 컴포넌트 계층 시각화
 
+```
 MainPage
 ├── Header
 │   ├── LogoButton
@@ -32,11 +33,14 @@ MainPage
         └── DetailList
 
 
+```
+
+
 
 ⸻
 
 ## 🗂 폴더 구조 설계
-
+```
 /src
   /components
     /MainPage
@@ -82,6 +86,8 @@ MainPage
   /utils
     formatCurrency.js
     validateInput.js
+```
+
 
 
 
